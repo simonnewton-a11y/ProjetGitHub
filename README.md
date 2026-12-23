@@ -90,8 +90,6 @@ python calculatriceTP.py
 
 
 
-\## Auteur
-
 
 
 Projet réalisé dans le cadre d'un travail pratique informatique.
